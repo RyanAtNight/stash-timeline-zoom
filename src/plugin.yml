@@ -1,0 +1,13 @@
+name: Timeline Zoom
+description: Scroll over the scene preview strip to zoom between native detail and the whole video.
+version: 0.1.0
+ui:
+  javascript:
+    - timeline-zoom.js
+  css:
+    - timeline-zoom.css
+settings:
+  reverseScroll:
+    displayName: Reverse scroll direction
+    type: BOOLEAN
+    description: Scroll up to zoom out and down to zoom in. Refresh the player page after changing this setting.
