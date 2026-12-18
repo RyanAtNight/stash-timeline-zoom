@@ -11,12 +11,22 @@ Hover over the previews below the player and use the mouse wheel.
 Zoom follows playback and resets when you leave the player. It uses the existing
 sprite sheet, so zooming does not generate images or change your media.
 
+[Watch the 21-second demo](https://github.com/RyanAtNight/stash-timeline-zoom/releases/download/v0.1.0/timeline-zoom.mp4)
+
 ## Install
 
 Tested on Stash v0.31.1 in desktop Chrome. No extra runtime dependencies.
 The scene needs generated sprites and the player scrubber must be enabled.
 
-1. Download **timelineZoom.zip** and extract it into a new folder named
+In **Settings → Plugins**, add the following source URL, then install **Timeline Zoom** from the available plugins.
+
+```text
+https://github.com/RyanAtNight/stash-timeline-zoom/releases/latest/download/index.yml
+```
+
+### Manual installation
+
+1. Download [timelineZoom.zip](https://github.com/RyanAtNight/stash-timeline-zoom/releases/latest/download/timelineZoom.zip) and extract it into a new folder named
    **timelineZoom** inside your Stash plugins directory.
 2. Check that the manifest is directly at **plugins/timelineZoom/timelineZoom.yml**.
 3. In Settings → Plugins, reload plugins. Refresh the browser and open a scene.
